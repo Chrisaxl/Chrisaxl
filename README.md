@@ -2,20 +2,18 @@
 
 <div align="center">
 
-### Desenvolvedor em formação | Python | Back-End | Inteligência Artificial
+### Python Developer | Back-End | Artificial Intelligence
 
-Construindo conhecimento, desenvolvendo projetos e explorando o potencial da tecnologia para resolver problemas reais.
-
-<br>
+Desenvolvendo projetos, explorando novas tecnologias e transformando aprendizado em soluções práticas.
 
 <a href="https://github.com/Chrisaxl">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>
 <a href="https://www.linkedin.com/in/chris-axl/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
 <a href="https://instagram.com/CXRUNNER_OFC">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
 </a>
 
 </div>
@@ -24,72 +22,89 @@ Construindo conhecimento, desenvolvendo projetos e explorando o potencial da tec
 
 ## 🚀 Sobre mim
 
-Olá! Sou **Chris Axl**, tenho 18 anos e estou construindo minha trajetória profissional na área de tecnologia.
+Olá! Sou Chris Axl, tenho 18 anos e estou construindo minha trajetória na área de tecnologia.
 
-Atualmente, dedico meus estudos ao desenvolvimento de software por meio da **DIO (Digital Innovation One)**, onde participo de bootcamps, desenvolvo projetos práticos e exploro novas tecnologias.
+Atualmente, estudo desenvolvimento de software pela **DIO**, participando de bootcamps e desenvolvendo projetos práticos.
 
-Tenho interesse especial em:
-
-- 🐍 **Python:** lógica de programação e desenvolvimento de aplicações.
-- ⚙️ **Back-End:** construção de sistemas e soluções.
-- 🤖 **Inteligência Artificial:** LLMs, IA generativa, engenharia de prompt e agentes de IA.
-
-Acredito que aprender tecnologia vai muito além de consumir conteúdo: é preciso colocar o conhecimento em prática, desenvolver projetos e evoluir constantemente.
-
-**Este GitHub é o registro dessa jornada.**
+Meus principais interesses são **Python, Back-End e Inteligência Artificial**, áreas nas quais busco aprofundar meus conhecimentos e evoluir constantemente.
 
 ## 🛠️ Tecnologias e ferramentas
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode,sqlite,azure&theme=dark" alt="Tecnologias">
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Google_ADK-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google ADK">
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini">
+<img src="https://img.shields.io/badge/MCP-6366F1?style=flat-square" alt="MCP">
+<img src="https://img.shields.io/badge/IA_Generativa-8A2BE2?style=flat-square" alt="IA Generativa">
 
 </div>
 
-**Áreas de estudo:**
-- Desenvolvimento com Python.
-- Fundamentos de Back-End.
-- Inteligência Artificial e LLMs.
-- Engenharia de Prompt.
-- Versionamento de código com Git e GitHub.
+**Áreas de estudo:** Python • Back-End • LLMs • IA Generativa • Engenharia de Prompt • Agentes de IA.
 
 ## 📌 Projetos em destaque
 
-### 🤖 Marketing Intelligence
-**Inteligência Artificial aplicada ao Marketing**
+<div align="center">
 
-Projeto desenvolvido para um desafio da DIO, utilizando o Gemini Notebook para construir um segundo cérebro especializado em marketing, estratégia, persuasão ética e experiência do cliente.
+### 🤖 Agente de Estoque MCP
 
-[![Repositório](https://img.shields.io/badge/VER_PROJETO-181717?style=for-the-badge&logo=github)](https://github.com/Chrisaxl/marketing-intelligence)
+**Agente de IA para consultas de estoque em linguagem natural.**
+
+Projeto desenvolvido com Google ADK, Gemini e MCP Toolbox, integrando ferramentas de consulta a um banco SQLite com 18 produtos fictícios. Também utiliza Azure Key Vault para proteção da chave da API.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini">
+<img src="https://img.shields.io/badge/MCP_Toolbox-6366F1?style=flat-square" alt="MCP Toolbox">
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+
+<a href="https://github.com/Chrisaxl/agente-estoque-mcp">
+  <img src="https://img.shields.io/badge/VER_PROJETO-181717?style=for-the-badge&logo=github" alt="Ver projeto">
+</a>
+
+---
+
+### 🧠 Marketing Intelligence
+
+Projeto de aplicação de Inteligência Artificial ao marketing, utilizando Gemini Notebook para estruturar conhecimentos, estratégias e experiências na área.
+
+<a href="https://github.com/Chrisaxl/marketing-intelligence">
+  <img src="https://img.shields.io/badge/VER_PROJETO-181717?style=for-the-badge&logo=github" alt="Ver projeto">
+</a>
+
+---
 
 ### 🐍 Sistema Bancário em Python
-**Lógica de programação e boas práticas**
 
-Aplicação desenvolvida em Python para simular operações bancárias, com menu interativo, saques, extrato, estruturas condicionais, laços de repetição e tratamento de erros.
+Aplicação bancária desenvolvida em Python, explorando lógica de programação, estruturas condicionais, laços de repetição e boas práticas.
 
-[![Repositório](https://img.shields.io/badge/VER_PROJETO-181717?style=for-the-badge&logo=github)](https://github.com/Chrisaxl/Sistema-Banc-rio-Simples-em-Python---Boas-pr-ticas)
+<a href="https://github.com/Chrisaxl/Sistema-Banc-rio-Simples-em-Python---Boas-pr-ticas">
+  <img src="https://img.shields.io/badge/VER_PROJETO-181717?style=for-the-badge&logo=github" alt="Ver projeto">
+</a>
 
-## 📚 Estudos e aprendizado contínuo
+</div>
 
-Atualmente, estou desenvolvendo meus conhecimentos por meio de bootcamps e formações da DIO.
+## 📚 Formação e aprendizado
 
-**Conteúdos estudados:**
+Atualmente estudando pela DIO:
 
 - Aplicações Práticas de LLMs.
 - Arquiteturas e Estruturas de LLMs.
 - Técnicas de Engenharia de Prompt.
-- Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes.
+- Fundamentos da IA Moderna.
 - Versionamento de Código com Git e GitHub.
 
-*Minha formação está em andamento, e novos conhecimentos e projetos serão adicionados conforme minha evolução.*
+*Formação em andamento, sempre buscando novos conhecimentos e desafios.*
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Chrisaxl&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Chrisaxl&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chrisaxl&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chrisaxl&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Linguagens mais utilizadas">
 
 </div>
 
@@ -99,6 +114,6 @@ Atualmente, estou desenvolvendo meus conhecimentos por meio de bootcamps e forma
 
 ### 💡 Sempre aprendendo. Sempre construindo.
 
-**O próximo projeto começa com o próximo aprendizado.**
+**Construindo hoje o desenvolvedor que quero ser amanhã.** 🚀
 
 </div>
